@@ -1,0 +1,117 @@
+
+aside {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    width: 320px;
+    padding: 20px;
+    background-color: #f1faee;
+    overflow: hidden;
+}
+
+#sidebar-button {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    top: 0;
+    transform: translate(-24px, -24px) rotate(45deg);
+    background-color: #1d3557;
+    left: 0;
+    border: none;
+    cursor: pointer;
+    z-index: 9999;
+    border-radius: 0;
+}
+
+#sidebar-button:hover {
+    background-color: #457b9d;
+}
+
+aside button {
+    cursor: pointer;
+    border-radius: 8px;
+    background-color: #a8dadc;
+    border: solid 1px #777;
+    transition: background-color 150ms ease;
+}
+
+aside button:hover {
+    background-color: #baeef0;
+}
+
+#new-button {
+    width: 100%;
+    height: 120px;
+}
+
+#archive-button {
+    width: 100%;
+    height: 50px;
+    font-family: 'Jersey 20';
+    font-size: 1.3rem;
+}
+
+#reminders-container {
+    height: 200px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.reminders-head {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#reminders-container h3 {
+    font-size: 1.5rem;
+    font-family: 'Jersey 25';
+    color: #111;
+}
+
+.reminders-head button {
+    cursor: pointer;
+    width: fit-content;
+    height: fit-content;
+    background: none;
+    border: none;
+    margin-bottom: -5px;
+}
+
+.reminders-head button svg {
+    fill: #1d3557;
+}
+
+.reminders-head button:hover {
+    background: none;
+}
+
+#reminders-body {
+    height: calc(100% - 30px);
+    width: 100%;
+    margin-top: 12px;
+}
+
+#reminders-body li {
+    padding: 6px 10px;
+    font-family: "Jersey 20";
+    font-size: 20px;
+    margin-top: 4px;
+    background-color: #457b9d;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#reminders-body li span svg {
+    cursor: pointer;
+    fill: #e63946;
+}
+
+#reminders-body li:hover {
+    background-color: #d7d7d7;
+}
